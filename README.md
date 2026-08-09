@@ -81,6 +81,11 @@ This file tracks my progress through [PortSwigger Web Security Academy](https://
 | 43  | 2026-08-2 | SSRF | Basic SSRF against another back-end system | APPRENTICE | N/A |
 | 44  | 2026-08-2 | SSRF | SSRF with blacklist-based input filter | PRACTITIONER | N/A |
 | 45  | 2026-08-2 | SSRF | SSRF with filter bypass via open redirection vulnerability | PRACTITIONER | N/A |
+| 46  | 2026-08-9 | API testing | Exploiting an API endpoint using documentation | APPRENTICE | N/A |
+| 45  | 2026-08-9 | API testing | Finding and exploiting an unused API endpoint | PRACTITIONER | N/A |
+| 45  | 2026-08-9 | API testing | Exploiting a mass assignment vulnerability | PRACTITIONER | N/A |
+<!--| 45  | 2026-08-2 | SSRF | SSRF with filter bypass via open redirection vulnerability | PRACTITIONER | N/A |
+
 
 
 <!--| 12  | 2026-06-19 |  SQL injection | SQL injection UNION attack, finding a column containing text | PRACTITIONER | N/A |
