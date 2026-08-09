@@ -82,9 +82,12 @@ This file tracks my progress through [PortSwigger Web Security Academy](https://
 | 44  | 2026-08-2 | SSRF | SSRF with blacklist-based input filter | PRACTITIONER | N/A |
 | 45  | 2026-08-2 | SSRF | SSRF with filter bypass via open redirection vulnerability | PRACTITIONER | N/A |
 | 46  | 2026-08-9 | API testing | Exploiting an API endpoint using documentation | APPRENTICE | N/A |
-| 45  | 2026-08-9 | API testing | Finding and exploiting an unused API endpoint | PRACTITIONER | N/A |
-| 45  | 2026-08-9 | API testing | Exploiting a mass assignment vulnerability | PRACTITIONER | N/A |
-<!--| 45  | 2026-08-2 | SSRF | SSRF with filter bypass via open redirection vulnerability | PRACTITIONER | N/A |
+| 47  | 2026-08-9 | API testing | Finding and exploiting an unused API endpoint | PRACTITIONER | N/A |
+| 48  | 2026-08-9 | API testing | Exploiting a mass assignment vulnerability | PRACTITIONER | N/A |
+| 49  | 2026-08-2 | GraphQL API | Accessing private GraphQL posts | APPRENTICE | N/A |
+| 50  | 2026-08-2 | GraphQL API | Accidental exposure of private GraphQL fields | PRACTITIONER | N/A |
+| 51  | 2026-08-2 | GraphQL API | Finding a hidden GraphQL endpoint | PRACTITIONER | N/A |
+
 
 
 
