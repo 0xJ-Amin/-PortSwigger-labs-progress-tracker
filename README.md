@@ -81,12 +81,20 @@ This file tracks my progress through [PortSwigger Web Security Academy](https://
 | 43  | 2026-08-2 | SSRF | Basic SSRF against another back-end system | APPRENTICE | N/A |
 | 44  | 2026-08-2 | SSRF | SSRF with blacklist-based input filter | PRACTITIONER | N/A |
 | 45  | 2026-08-2 | SSRF | SSRF with filter bypass via open redirection vulnerability | PRACTITIONER | N/A |
-| 46  | 2026-08-9 | API testing | Exploiting an API endpoint using documentation | APPRENTICE | N/A |
+| 46  | 2026-08-9 | API testing | Exploiting an API endpoint using documentation | APPRENReflected XSS into attribute with angle brackets HTML-encodedTICE | N/A |
 | 47  | 2026-08-9 | API testing | Finding and exploiting an unused API endpoint | PRACTITIONER | N/A |
 | 48  | 2026-08-9 | API testing | Exploiting a mass assignment vulnerability | PRACTITIONER | N/A |
 | 49  | 2026-08-2 | GraphQL API | Accessing private GraphQL posts | APPRENTICE | N/A |
 | 50  | 2026-08-2 | GraphQL API | Accidental exposure of private GraphQL fields | PRACTITIONER | N/A |
 | 51  | 2026-08-2 | GraphQL API | Finding a hidden GraphQL endpoint | PRACTITIONER | N/A |
+| 52  | 2026-09-6 | XSS | Reflected XSS into HTML context with nothing encoded | APPRENTICE | N/A |
+| 53  | 2026-09-6 | XSS | Stored XSS into HTML context with nothing encoded | APPRENTICE | N/A |
+| 54  | 2026-09-6 | XSS | DOM XSS in document.write sink using source location.search | APPRENTICE | N/A |
+| 55  | 2026-09-6 | XSS | DOM XSS in innerHTML sink using source location.search | APPRENTICE | N/A |
+| 56  | 2026-09-6 | XSS | DOM XSS in jQuery anchor href attribute sink using location.search source | APPRENTICE | N/A |
+| 57  | 2026-09-6 | XSS | DOM XSS in jQuery selector sink using a hashchange event | APPRENTICE | N/A |
+| 58  | 2026-09-6 | XSS | Reflected XSS into attribute with angle brackets HTML-encoded | APPRENTICE | N/A |
+
 
 
 
