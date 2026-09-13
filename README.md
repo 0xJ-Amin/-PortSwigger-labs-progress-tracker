@@ -94,13 +94,13 @@ This file tracks my progress through [PortSwigger Web Security Academy](https://
 | 56  | 2026-09-6 | XSS | DOM XSS in jQuery anchor href attribute sink using location.search source | APPRENTICE | N/A |
 | 57  | 2026-09-6 | XSS | DOM XSS in jQuery selector sink using a hashchange event | APPRENTICE | N/A |
 | 58  | 2026-09-6 | XSS | Reflected XSS into attribute with angle brackets HTML-encoded | APPRENTICE | N/A |
+| 59  | 2026-09-13 |  XSS | Stored XSS into anchor href attribute with double quotes HTML-encoded | APPRENTICE | N/A |
+| 60  | 2026-09-13 |  XSS | Reflected XSS into a JavaScript string with angle brackets HTML encoded | APPRENTICE | N/A |
+| 61  | 2026-09-13 |  XSS | DOM XSS in document.write sink using source location.search inside a select element | PRACTITIONER | N/A |
+| 62  | 2026-09-13 |  XSS | DOM XSS in AngularJS expression with angle brackets and double quotes HTML-encoded | PRACTITIONER | N/A |
+| 63  | 2026-09-13 |  XSS | Reflected DOM XSS | PRACTITIONER | N/A |
+| 64  | 2026-09-13 |  XSS | Stored DOM XSS | PRACTITIONER | N/A |
 
 
-
-
-
-<!--| 12  | 2026-06-19 |  SQL injection | SQL injection UNION attack, finding a column containing text | PRACTITIONER | N/A |
-| 13  | 2026-06-19 |  SQL injection | SQL injection UNION attack, finding a column containing text | PRACTITIONER | N/A |
--->
 
 
