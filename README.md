@@ -100,6 +100,15 @@ This file tracks my progress through [PortSwigger Web Security Academy](https://
 | 62  | 2026-09-13 |  XSS | DOM XSS in AngularJS expression with angle brackets and double quotes HTML-encoded | PRACTITIONER | N/A |
 | 63  | 2026-09-13 |  XSS | Reflected DOM XSS | PRACTITIONER | N/A |
 | 64  | 2026-09-13 |  XSS | Stored DOM XSS | PRACTITIONER | N/A |
+| 65  | 2026-09-19 |  XSS | Reflected XSS into HTML context with most tags and attributes blocked | PRACTITIONER | N/A |
+| 66  | 2026-09-19 |  XSS | Reflected XSS into HTML context with all tags blocked except custom ones | PRACTITIONER | N/A |
+| 67  | 2026-09-19 |  XSS | Reflected XSS with some SVG markup allowed | PRACTITIONER | N/A |
+| 68  | 2026-09-19 |  XSS | Reflected XSS in canonical link tag | PRACTITIONER | N/A |
+| 69  | 2026-09-19 |  XSS | Reflected XSS into a JavaScript string with single quote and backslash escaped | PRACTITIONER | N/A |
+| 70  | 2026-09-19 |  XSS | Reflected XSS into a JavaScript string with angle brackets and double quotes HTML-encoded and single quotes escaped | PRACTITIONER | N/A |
+| 71  | 2026-09-19 |  XSS | Stored XSS into onclick event with angle brackets and double quotes HTML-encoded and single quotes and backslash escaped | PRACTITIONER | N/A |
+| 72  | 2026-09-19 |  XSS | Reflected XSS into a template literal with angle brackets, single, double quotes, backslash and backticks Unicode-escaped | PRACTITIONER | N/A |
+
 
 
 
